@@ -5,6 +5,6 @@ UNO Express is a fun and interesting game, traditionally played by a group of 2 
 Project Repository link: [Group_G_UNO-Card-Game](https://github.com/MiaYWei/Group_G_UNO-Card-Game)
 
 ## Documentation
-* User Manual
+* [User Manual](https://github.com/MiaYWei/Group_G_UNO-Card-Game/wiki/User-Manual)
 
 * Developer Manual
