@@ -1,3 +1,4 @@
+<div style="text-align: justify"> 
 ## Contents
 * Introduction
 * Installation 
@@ -34,11 +35,13 @@ Go to https://github.com/MiaYWei/Group_G_UNO-Card-Game and click on "Download" o
 
 ## Compiling the project 
 
-* Open the folder containing the project downloaded in the previous step and copy its     path.
+* Open the folder containing the project downloaded in the previous step and copy its path.
 * Open Cygwin64 Terminal, type cd (path), and enter.
 * Ensure to initialize the project using `make clean` to remove all build artifacts.
-* Type the command `make all` and enter.
-* After the execution of the previous command, we see that object files and executable files will be created in the bin folder.
+* Type the command `make all` and click on enter. Screenshot below shows the expected output after executing this command
+![image](https://user-images.githubusercontent.com/42897174/102668707-96ee6500-415a-11eb-8da2-68475005f59a.png)
+
+* After the execution of the previous command, we see that the executable files will be created in the bin folder.
 * The user can run the application by using the command `./bin/UNO-Card-Game.exe`.
 
 ## Testing
@@ -92,8 +95,15 @@ This game is designed with a predefined set of rules for the human player to fol
 
 Scenarios where the Human player will be faced with warning:
 
-* When a invalid card is chosen. Say, for example, when the card discarded does not match   the card on table with either color/number.
+* When a invalid card is chosen. Say,for example, when the card discarded does not match   the card on table with either color/number.
 * When you discard a card that doesn't belong to your deck of cards.
-* When you try to draw card twice from the draw pile. Just one draw card per turn is 
-  allowed.
+* When you try to draw card twice from the draw pile. Just one draw card per turn is allowed.
 * When you try to end you turn before you draw card/discard card. If you don't have any   cards to match the card on the table, you are expected to draw card first and then end   your turn.
+
+
+</div>
+
+
+
+
+
