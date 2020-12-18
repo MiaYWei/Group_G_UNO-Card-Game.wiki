@@ -134,10 +134,13 @@ Coding conventions are as follows:
 12. Soft-Coding preferred over Hard-Coding.
 
 13. All files shall have header guards
-`#ifndef __MY_HEADER__
-#define __MY_HEADER__
-...
-#endif // __ MY_HEADER__`
+`#ifndef __MY_HEADER__`
+
+`#define __MY_HEADER__`
+` `
+`...`
+` `
+`#endif // __ MY_HEADER__`
 
 14. Every file shall include all required headers.
 
@@ -175,7 +178,7 @@ The software is structured into 3 main modules, which are further divided into s
    
    ● confirm_selection () - Confirms user selection for request card and exit game operation
 
-### Management Module
+### 2. Management Module
 
 1. Game Management (#Release 1) 
 
@@ -207,7 +210,7 @@ The software is structured into 3 main modules, which are further divided into s
 
    ● draw_one() - The next player will have to pick up one card and forfeit his/her turn 
 
-### Player Module (#Release 1)
+### 3. Player Module (#Release 1)
 
 1. Human Player 
 
