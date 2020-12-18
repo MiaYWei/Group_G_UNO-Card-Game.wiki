@@ -139,9 +139,9 @@ Coding conventions are as follows:
 `#ifndef __MY_HEADER__`
 
 `#define __MY_HEADER__`
-` `
+
 `...`
-` `
+
 `#endif // __ MY_HEADER__`
 
 14. Every file shall include all required headers.
@@ -156,17 +156,17 @@ The software is structured into 3 main modules, which are further divided into s
 
 ### 1. Game Main Menu
 
-   ● display_main_menu() - Displays the main menu of the opening screen of the game, 4 selectable options to operate the game. 
+    ● display_main_menu() - Displays the main menu of the opening screen of the game, 4 selectable options to operate the game. 
 
-   ● start_new_game()- Executes and start the main program 
+    ● start_new_game()- Executes and start the main program 
 
-   ● display_game_rules () - Displays the rules of UNO express 
+    ● display_game_rules () - Displays the rules of UNO express 
 
-   ● exit_game () - Exit the program and return to the main menu 
+    ● exit_game () - Exit the program and return to the main menu 
 
-   ● display_player_turn ()- Displays whose turn it is to play the game 
+    ● display_player_turn ()- Displays whose turn it is to play the game 
 
-   ● display_player_deck () - Displays the cards owned by the player.
+    ● display_player_deck () - Displays the cards owned by the player.
 
 2. Warning Screen 
 
