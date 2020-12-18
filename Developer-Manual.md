@@ -94,6 +94,7 @@ Coding conventions are as follows:
 5. If statements:
  
    i. Always use curly brackets, even if there is only 1 statement.
+
    ii. Start curly bracket at the end of the first line. The ending curly bracket should go on a new line in the same column where the if begins. 
 
 `Example:`
@@ -134,6 +135,7 @@ Coding conventions are as follows:
 12. Soft-Coding preferred over Hard-Coding.
 
 13. All files shall have header guards
+
 `#ifndef __MY_HEADER__`
 
 `#define __MY_HEADER__`
