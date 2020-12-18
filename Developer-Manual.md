@@ -87,7 +87,7 @@ Coding conventions are as follows:
 
 2. Constants:
 
-3. All constant names shall use capital letters with "_" separator.
+3. All constant names shall use capital letters with the "_" separator.
 
 4. Indentation shall use 4 spaces and not tabs.
 
@@ -96,16 +96,18 @@ Coding conventions are as follows:
    i. Always use curly brackets, even if there is only 1 statement.
    ii. Start curly bracket at the end of the first line. The ending curly bracket should go on a new line in the same column where the if begins. 
 
-`Example:
-if (value == 1) {
+`Example:`
+`if (value == 1) {`
 
-    value = 2;
+    `value = 2;`
 
-}`
+`}`
 
-6. Place constants on the right-hand side (RHS) in equality/inequality checks. Example: value == 1
+6. Place constants on the right-hand side (RHS) in equality/or inequality checks. 
 
-7. Order of function parameters shall be: Inputs, Inputs & Outputs, Outputs.
+`Example: value == 1`
+
+7. Order of function parameters shall be Inputs, Inputs & Outputs, Outputs.
 
 8. Lines should be less than 80 characters (approx. and indentation does not count towards the 80 characters)
 
@@ -115,7 +117,7 @@ if (value == 1) {
 
    ii. Use the .c for source files.
 
-   iii.The names of files shall be lowercase without spaces to avoid OS conflicts.
+   iii. The names of files shall be lowercase without spaces to avoid OS conflicts.
 
 9. Avoid using global variables.
 
@@ -145,17 +147,17 @@ if (value == 1) {
 
 ## Feature Description and Details
 
-The software is structured into 3 main modules, which is further divided into sub-modules by functionalities.
+The software is structured into 3 main modules, which are further divided into sub-modules by functionalities.
 
 ### 1. Game Main Menu
 
-   ● display_main_menu() - Displays main menu of the opening screen of the game, 4 selectable options to operate the game. 
+   ● display_main_menu() - Displays the main menu of the opening screen of the game, 4 selectable options to operate the game. 
 
    ● start_new_game()- Executes and start the main program 
 
    ● display_game_rules () - Displays the rules of UNO express 
 
-   ● exit_game () - Exit the program and return to main menu 
+   ● exit_game () - Exit the program and return to the main menu 
 
    ● display_player_turn ()- Displays whose turn it is to play the game 
 
@@ -163,7 +165,7 @@ The software is structured into 3 main modules, which is further divided into su
 
 2. Warning Screen 
 
-   ● timeout_warning()-Warns the player about the time remaining to make the next choice. 
+   ● timeout_warning()- Warns the player about the time remaining to make the next choice. 
 
    ● invalidCard_warning() - Warns the player if the player drops an invalid card.
 
