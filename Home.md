@@ -7,4 +7,4 @@ Project Repository link: [Group_G_UNO-Card-Game](https://github.com/MiaYWei/Grou
 ## Documentation
 * [User Manual](https://github.com/MiaYWei/Group_G_UNO-Card-Game/wiki/User-Manual)
 
-* Developer Manual
+* [Developer Manual](https://github.com/MiaYWei/Group_G_UNO-Card-Game/wiki/Developer-Manual)
