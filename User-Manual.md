@@ -44,7 +44,7 @@ To Ensure that project(program) is compiled and running:
 
 4. Compile by using `make` to build the application
 
-5. Type bin/./Group_G_UNO-Card-Game.exe to run the project(or game). //Krithiga if this is needed, edit it and check the name of the executable file.
+5. Type `bin/./Group_G_UNO-Card-Game.exe` to run the project(or game). //Krithiga if this is needed, edit it and check the name of the executable file.
 Note: DEBUG can be enabled by appending DEBUG=1 to the make command (i.e. make DEBUG=1) //Krithiga, if this is needed keep it or else delete this.
 
 ## Testing
@@ -82,7 +82,7 @@ If user choose the option of starting the game, the following screen is displaye
 
 If user wishes to quit the game, human player can enter “q” or “Q” using the keyboard.
 
-Note: PLayer **MUST** follow the rules displayed in the game. If not followed, a warning message is displayed as shown below for one of the input case,
+Note: PLayer **MUST** follow the rules displayed in the game. If not followed, a warning message is displayed as shown below for one of the input cases,
 
 ////Krithiga, screenshot.
 
