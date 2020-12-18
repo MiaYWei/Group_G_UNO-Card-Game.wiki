@@ -1,14 +1,14 @@
 ## Content
 
 * Software Overview
-* Design Requirements
+* File and Folder Structure Organization
 * Program Flowchart Process
 * Coding Language and Convention
 * Feature Description and Details
 * Function Input and Output
 * Example on Program Output
 * Testing Strategy
-* File Organization
+
 
 ## Software Overview
 
@@ -16,9 +16,7 @@
 
 UNO Express is a fun and interesting game, traditionally played by a group of 2 to 4 people with a deck of printed cards. We are proposing to develop this interactive game online in C programming language which supports a single player competing against a computer opponent. Playing games online with computers could speed up our responses and develop logic skills. And during the COVID-19 pandemic, we can use this game to keep ourselves entertained while maintaining our social circle. What’s more, this game will keep you engaged and help reduce stress. This time you neither need to fret over saying UNO before you drop your penultimate card nor wait until the deck is shuffled. By this project, we intend to develop a UNO game engine that can make choices while adhering to the rules of the game.
 
-## Design Requirements
-
-### File and Folder Structure Organization:
+## File and Folder Structure Organization:
 
 1. bin: This folder has executable and data files for the game 'Group_G_UNO-Card-Game'.
    
@@ -100,10 +98,12 @@ Coding conventions are as follows:
 
 `Example:
 if (value == 1) {
+
     value = 2;
+
 }`
 
-6. Place constants on the right hand side (RHS) in equality/inequality checks. Example: value == 1
+6. Place constants on the right-hand side (RHS) in equality/inequality checks. Example: value == 1
 
 7. Order of function parameters shall be: Inputs, Inputs & Outputs, Outputs.
 
@@ -169,7 +169,7 @@ The software is structured into 3 main modules, which is further divided into su
 
 3. Notification Screen 
 
-   ● display_winner ()- Displays the winner of current game 
+   ● display_winner ()- Displays the winner of the current game 
    
    ● confirm_selection () - Confirms user selection for request card and exit game operation
 
@@ -195,7 +195,7 @@ The software is structured into 3 main modules, which is further divided into su
 
    ● get_card_description ()- Gives description of each card 
    
-   ● get_card_from_stack() - This function returns the top most card from the stack. Can be called by both human as well as computer
+   ● get_card_from_stack() - This function returns the topmost card from the stack. Can be called by both human as well as computer
 
 3. Cards Management – Action Cards (#Release 2) 
 
@@ -222,6 +222,14 @@ The software is structured into 3 main modules, which is further divided into su
 
    ● choose_card_V1()- choose any valid card, but action cards have higher priority 
 
-   ● choose_card_V2()- algorithm for the computer player that will choose the best card for purpose of winning the game, with respect to the cards on table and owned cards (#Release 2) 
+   ● choose_card_V2()- algorithm for the computer player that will choose the best card for purpose of winning the game, with respect to the cards on the table and owned cards (#Release 2) 
 
    ● draw_card- draw the available card and update the user's current card list
+
+## Testing Strategy
+
+All testing is black-box testing. All tests can be run from a single executable. Testing of common functions is assumed through other test cases. If the common functions are incorrect it will appear as failed test cases elsewhere.
+
+### Read Config File
+
+/// Krithiga, Here I am not sure what to add
