@@ -1,4 +1,4 @@
-<div style="text-align: justify"> 
+<div style="text-align: justify">  
 
 ## Contents
 * Introduction
@@ -32,7 +32,8 @@ git clone https://github.com/MiaYWei/Group_G_UNO-Card-Game
 
 OR 
 
-Go to https://github.com/MiaYWei/Group_G_UNO-Card-Game and click on "Download" option to download the zip folder of the project.
+Go to https://github.com/MiaYWei/Group_G_UNO-Card-Game and click on "Download" option to download the
+zip folder of the project.
 
 ## Compiling the project 
 
@@ -48,7 +49,7 @@ Go to https://github.com/MiaYWei/Group_G_UNO-Card-Game and click on "Download" o
 
 ## Testing
 
-* After executing the 'make all' command, we will see a 'UNO-Card-Game_Test.exe' file created in the bin folder. To run th test files
+* After executing the 'make all' command, we will see a 'UNO-Card-Game_Test.exe' file created in the bin folder. To run the test files
   please use the command `./bin/UNO-Card-Game_Test.exe`.
 * The output of the test file is logged to 'test_log.txt' in the same folder. This file gives the summary of the outputs
   (success/failure) for all the test cases in the test files. 
