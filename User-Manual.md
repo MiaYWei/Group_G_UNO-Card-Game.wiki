@@ -42,7 +42,7 @@ zip folder of the project.
 * Ensure to initialize the project using `make clean` to remove all build artifacts.
 * Type the command `make all` and click on enter. Screenshot below shows the expected output after executing this command.
 
-![image](https://user-images.githubusercontent.com/42897174/102668707-96ee6500-415a-11eb-8da2-68475005f59a.png)
+![image](https://user-images.githubusercontent.com/42897174/102673419-12074980-4162-11eb-9527-53d12538f409.png)
 
 * After the execution of the previous command, we see that the executable files will be created in the bin folder.
 * The user can run the application by using the command `./bin/UNO-Card-Game.exe`.
