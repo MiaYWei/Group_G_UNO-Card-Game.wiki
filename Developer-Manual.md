@@ -29,8 +29,11 @@ The program will understand these specified inputs and carry the game forward.
 
 The working of the software is depicted in the form of flowchart below.
 
-![image](https://user-images.githubusercontent.com/42897174/102679801-776a3300-4180-11eb-9b48-03f0eee1fec6.png)
 
+
+
+![image](https://user-images.githubusercontent.com/42897174/102681512-ee5af800-418f-11eb-9be1-0e06a295289e.png)
+![image](https://user-images.githubusercontent.com/42897174/102681530-0f234d80-4190-11eb-9ea8-477653b17b73.png)
 
 
 
