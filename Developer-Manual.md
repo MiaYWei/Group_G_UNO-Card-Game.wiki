@@ -52,26 +52,26 @@ The software is equipped with the following functionalities
     * Warning messages: In case of an illegal choice by the Human player. 
     * Display the latest discarded card information for each round: color and number or name.
     * Display whose turn it is - human or computer as soon as one player ends his turn.
-5. Start a new game:  
+4. Start a new game:  
     * Human player always starts the game first. 
     * Player name inquiry screen: Requires the Human player to enter his/her name. 
     * Each player will get five cards to start the game. 
 6. Exit the game:  
-   * Human player enters “q” or “Q” to quit the game. 
-   * Warning message to confirm the exit action. 
-   * Human player confirms the action or cancels the warning message.
+    * Human player enters “q” or “Q” to quit the game. 
+    * Warning message to confirm the exit action. 
+    * Human player confirms the action or cancels the warning message.
 7.	On each turn of the game, the player must perform one of the following actions.
-   * Drop a card matching the previous card on the table (discarded card) in color, number or symbol
+    * Drop a card matching the previous card on the table (discarded card) in color, number or symbol
    (symbols represent Action Cards).
-   * Request a card from the system by entering 'n' or 'N' on the keyboard, if there is no playable card in your hand
-   * Request to end turn by pressing 'e' or 'E'.
-   * If you have a matching card in your deck, you can discard it by using the following keyboard input combinations
-     * Skip cards- Combine the first letter of the color with 'S', so if you want to discard(RED,SKIP), Press RS.
-     * Draw one cards- Combine the first letter of the color with 'O', so if you want to discard(RED,DRAW-ONE), Press R0.
-     * Wild card- Press AW.
-     * Wild Draw two cards- Press AT.
+    * Request a card from the system by entering 'n' or 'N' on the keyboard, if there is no playable card in your hand
+    * Request to end turn by pressing 'e' or 'E'.
+    * If you have a matching card in your deck, you can discard it by using the following keyboard input combinations
+      * Skip cards- Combine the first letter of the color with 'S', so if you want to discard(RED,SKIP), Press RS.
+      * Draw one cards- Combine the first letter of the color with 'O', so if you want to discard(RED,DRAW-ONE), Press R0.
+      * Wild card- Press AW.
+      * Wild Draw two cards- Press AT.
      (A above stands for Action cards, W stands for Wild, T stands for draw Two)
-   * To quit the game, Press Q or q. (You can choose to quit the game at any point of time).
+    * To quit the game, Press Q or q. (You can choose to quit the game at any point of time).
 8.  Once a player has no cards left, the game is over and s/he is declared the winner.
 9.  Winning the game: The winner is the first player to get rid of all the cards in his/her hand.
 10. End of the game message: Notification for Winner of the game with the player’s name.
