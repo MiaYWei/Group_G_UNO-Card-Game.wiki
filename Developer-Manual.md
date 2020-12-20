@@ -30,11 +30,8 @@ The program will understand these specified inputs and carry the game forward.
 The working of the software is depicted in the form of flowchart below.
 
 
-
-
 ![image](https://user-images.githubusercontent.com/42897174/102681512-ee5af800-418f-11eb-9be1-0e06a295289e.png)
 ![image](https://user-images.githubusercontent.com/42897174/102681530-0f234d80-4190-11eb-9ea8-477653b17b73.png)
-
 
 
 ## Functional Requirements
@@ -66,8 +63,8 @@ The software is equipped with the following functionalities
     * Request a card from the system by entering 'n' or 'N' on the keyboard, if there is no playable card in your hand
     * Request to end turn by pressing 'e' or 'E'.
     * If you have a matching card in your deck, you can discard it by using the following keyboard input combinations
-      * Skip cards- Combine the first letter of the color with 'S', so if you want to discard(RED,SKIP), Press RS.
-      * Draw one cards- Combine the first letter of the color with 'O', so if you want to discard(RED,DRAW-ONE), Press R0.
+      * Skip cards- Combine the first letter of the color with 'S', so if you want to discard(Red,Skip), Press RS.
+      * Draw one cards- Combine the first letter of the color with 'O', so if you want to discard(Red,Draw-one), Press R0.
       * Wild card- Press AW.
       * Wild Draw two cards- Press AT.
      (A above stands for Action cards, W stands for Wild, T stands for draw Two)
@@ -175,7 +172,8 @@ in the future and are open to suggestions.
 * Timer implementation to monitor the time taken by the human player to make his choice during each turn. If he exceeds the
   stipulated time, we can give out a warning.
 * Scoreboard display to keep in track the player history and show the lead players
-* Extend the application to a multiplayer game.    
+* Extend the application to a multiplayer game.  
+  
 
 
 
