@@ -1,4 +1,4 @@
-<div style="text-align: justify"> 
+<div class=text-justify>
 
 ## Content
 
@@ -17,17 +17,17 @@
 
 ## Software Overview
 
-The purpose of this project is to develop the UNO Express card game in the C programming language. This game is adopted from the original
-UNO game and has been implemented with slight modifications to make the single-player game against a computer opponent more interesting.
-All these games require to run is a Cygwin compiler or any other IDE with GNU GCC compiler. The development has been done in a way to ensure 
-clarity as well as in adherence to the desired coding standards.
+The purpose of this project is to develop the UNO Express card game in C programming language. This game is adopted from the original
+UNO game and has been implemented with slight modifications to make the single player game against a computer opponent more interesting.
+All this games requires to run is a Cygwin compiler or any other IDE with GNU GCC compiler. The development has been done in away to ensure 
+clarity as well as in adherence with the desired coding standards.
 
 The UNO Express card specifies a predefined set of keyboard inputs a player must be using in order to play the game.
 The program will understand these specified inputs and carry the game forward.
 
 ## Flowchart 
 
-The working of the software is depicted in the form of a flowchart below.
+The working of the software is depicted in the form of flowchart below.
 
 
 
@@ -64,14 +64,14 @@ The software is equipped with the following functionalities
     * Drop a card matching the previous card on the table (discarded card) in color, number or symbol
    (symbols represent Action Cards).
     * Request a card from the system by entering 'n' or 'N' on the keyboard, if there is no playable card in your hand
-    * Request to end the turn by pressing 'e' or 'E'.
+    * Request to end turn by pressing 'e' or 'E'.
     * If you have a matching card in your deck, you can discard it by using the following keyboard input combinations
-      * Skip cards- Combine the first letter of the color with 'S', so if you want to discard(RED, SKIP), Press RS.
-      * Draw one card- Combine the first letter of the color with 'O', so if you want to discard(RED, DRAW-ONE), Press R0.
+      * Skip cards- Combine the first letter of the color with 'S', so if you want to discard(RED,SKIP), Press RS.
+      * Draw one cards- Combine the first letter of the color with 'O', so if you want to discard(RED,DRAW-ONE), Press R0.
       * Wild card- Press AW.
       * Wild Draw two cards- Press AT.
      (A above stands for Action cards, W stands for Wild, T stands for draw Two)
-    * To quit the game, Press Q or q. (You can choose to quit the game at any point in time).
+    * To quit the game, Press Q or q. (You can choose to quit the game at any point of time).
 8.  Once a player has no cards left, the game is over and s/he is declared the winner.
 9.  Winning the game: The winner is the first player to get rid of all the cards in his/her hand.
 10. End of the game message: Notification for Winner of the game with the player’s name.
@@ -84,7 +84,7 @@ The software is equipped with the following functionalities
     * You may play a Wild card on your turn even if you have another playable card in your hand.
 13. Action Card # 3 - Draw One card:  
     * When a player uses this card, the next player must draw a card and lose their turn.
-    * This card may only be played on a matching color.
+    * This card may only be played on a matching color or on another Draw One card.
 14. Action Card # 4 - Wild Draw Two cards:
     * When a player uses this card, s/he gets to choose the color to continue the game PLUS the next player
     must draw 2 cards from the DRAW pile and lose their turn.  
@@ -93,16 +93,16 @@ The software is equipped with the following functionalities
 ### Release Info
 
 The software was implemented and delivered in two releases.
-* Release 1 covers the Main menu, Normal cards functionality, and the Winner declaration.
-  Features 1-9 belongs to Release 1.
-* Release 2 includes the addition of action cards to the card set. Both the human and computer-related functions
+* Release 1 covers the Main menu, Normal cards functionality and the Winner declaration.
+  Features 1-9 belong to Release 1.
+* Release 2 includes the addition of action cards to the card set. Both the human and computer related functions
   for action cards were developed in this release.
   Features 10-14 belong to Release 2.
 
 
 ## Coding Language and Convention
 
-The application is developed entirely in the C programming language. The desired coding conventions for the C language
+The application is developed entirely in C programming language. The desired coding conventions for C language
 are followed and are aligned with the specifications provided by Prof Cristina Ruiz Martin of the course SYSC5709
 at Carleton University as part of the project requirements.
 
@@ -127,11 +127,11 @@ The project is divided into 5 modules as follows,
 
 * Menu Display-  Displays the Welcome screen along with the Main menu during the start of the game.
 
-* Game - This module handles the initialization of the game, assigning each player with 5 cards during the start of the game and setting up the discard and draw piles. This also has the functionality to end each player's turn as well as quit the game.
+* Game - This module handles the initialization of the game, assigning each player with 5 cards during the start of the game and setting up the discard and draw piles. This also has the functionality to end each player's turn as well as quit game.
 
-* Cards Management - All card related functionalities like the declaration of cards structures, global variables, add/remove the card, display card are all taken care of here.
+* Cards Management - All card related functionalities like the declaration of cards structures, global variables, add/remove card, display card are all taken care of here.
 
-* Computer Player - Computer player-related functions are implemented here.
+* Computer Player - Computer player related functions is implemented here.
 
 * Human Player- Human player functionality is supported here.
 
@@ -147,7 +147,7 @@ The desired file structure for the application is shown below.
 * Black-box testing strategy is used. All tests can be run by executing the 'UNO-Card-Game_Test' file inside the
 bin folder.
 * The test cases are logged into a file name 'test_log.txt' which is inside the '/test/include/data' folder.
-* All the test files are run at the same time. You can see the results of each test case printed module wise in the log 
+* All the test files are run at the same time. You can see the results of the each test case printed module wise in the log 
 file.
 * If a test case fails, then the status is printed in the output file with the expected and actual values.
 
@@ -168,15 +168,14 @@ quits the game
 
 ## Future work
 
-The project has been developed with an intention to deliver in two releases, keep in mind the time constraints. However,
+The project has been developed with an intention to deliver in two releases, keep in mind the time constraints. However
 below are some avenues for improvement that we identified during the course of development. We hope to work on these
 in the future and are open to suggestions. 
 
 * Timer implementation to monitor the time taken by the human player to make his choice during each turn. If he exceeds the
   stipulated time, we can give out a warning.
-* Scoreboard display to keep track of the player history and show the lead players
-* Extend the application to a multiplayer game.  
-  
+* Scoreboard display to keep in track the player history and show the lead players
+* Extend the application to a multiplayer game.    
 
 
 
