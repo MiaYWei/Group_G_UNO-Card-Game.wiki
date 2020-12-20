@@ -1,18 +1,17 @@
 <div class=text-justify>
 
-## Content
+## Contents
 
 * Software Overview
 * Flowchart 
 * Functional Requirements
 * Release Info
+* Coding Language and Convention
 * File and Folder Structure Organization
 * Modules
-* Coding Language and Convention
-* Feature Description and Details
-* Function Input and Output
-* Example on Program Output
 * Testing Strategy
+* Program Output
+* Future Work
 
 
 ## Software Overview
@@ -63,10 +62,10 @@ The software is equipped with the following functionalities
     * Request a card from the system by entering 'n' or 'N' on the keyboard, if there is no playable card in your hand
     * Request to end turn by pressing 'e' or 'E'.
     * If you have a matching card in your deck, you can discard it by using the following keyboard input combinations
-      * Skip cards- Combine the first letter of the color with 'S', so if you want to discard(Red,Skip), Press RS.
-      * Draw one cards- Combine the first letter of the color with 'O', so if you want to discard(Red,Draw-one), Press R0.
+      * Skip card- Combine the first letter of the color with 'S', so if you want to discard(Red,Skip), Press RS.
+      * Draw one card- Combine the first letter of the color with 'O', so if you want to discard(Red,Draw-one), Press R0.
       * Wild card- Press AW.
-      * Wild Draw two cards- Press AT.
+      * Wild Draw two card- Press AT.
      (A above stands for Action cards, W stands for Wild, T stands for draw Two)
     * To quit the game, Press Q or q. (You can choose to quit the game at any point of time).
 8.  Once a player has no cards left, the game is over and s/he is declared the winner.
@@ -108,7 +107,7 @@ at Carleton University as part of the project requirements.
 The following file structure is used to organize files in this repository:
 
 * /bin - Contains the files created after executing the make file.
-* /doc - Contains the designed flowchart for the application.  The main documentation can be found on the [UNO Express Card Game Documentation](https://github.com/MiaYWei/Group_G_UNO-Card-Game/wiki/User-Manual).
+* /doc - Contains the designed flowchart for the application.  The main documentation can be found in the [UNO Express User Manual](https://github.com/MiaYWei/Group_G_UNO-Card-Game/wiki/User-Manual).
 * /src - Contains the definition for all functions.
 * /include -  All Header files are included here that are used throughout the application.
 * /test
@@ -132,12 +131,6 @@ The project is divided into 5 modules as follows,
 
 * Human Player- Human player functionality is supported here.
 
-## File Structure
-
-The desired file structure for the application is shown below.
-
-(Add here after all updates)
-
 
 ## Testing Strategy
 
@@ -148,22 +141,24 @@ bin folder.
 file.
 * If a test case fails, then the status is printed in the output file with the expected and actual values.
 
-Refer to the [User Documentation](https://github.com/MiaYWei/Group_G_UNO-Card-Game/wiki/User-Manual) for help regarding executing the test files
+Refer to the [User Documentation](https://github.com/MiaYWei/Group_G_UNO-Card-Game/wiki/User-Manual) for help regarding executing the test files.
 
-The testing log file looks like this
+The testing log file looks like this,
 
-(Add here)
+![image](https://user-images.githubusercontent.com/42897174/102725377-3723c580-42e4-11eb-882e-171e52fb69fd.png)
+
 
 ## Program Output
 
 The image below shows the final output on the terminal. The game continues till one player wins the game or the human player 
-quits the game
+quits the game.
 
-(Add final output)
+![image](https://user-images.githubusercontent.com/42897174/102725444-c7faa100-42e4-11eb-9e17-ea7c97faa8fa.png)
 
 
 
-## Future work
+
+## Future Work
 
 The project has been developed with an intention to deliver in two releases, keep in mind the time constraints. However
 below are some avenues for improvement that we identified during the course of development. We hope to work on these
@@ -172,7 +167,8 @@ in the future and are open to suggestions.
 * Timer implementation to monitor the time taken by the human player to make his choice during each turn. If he exceeds the
   stipulated time, we can give out a warning.
 * Scoreboard display to keep in track the player history and show the lead players
-* Extend the application to a multiplayer game.    
+* Extend the application to a multiplayer game.  
+  
 
 
 
