@@ -12,7 +12,7 @@
 
 ## Introduction
 
-UNO Express Card Game is a fun and interesting game that is developed in  C programming language which supports a single player competing against a computer opponent. The game has been slightly modified to suit the development of a single-player game and make it simple and interesting at the same time.
+UNO Express Card Game is a fun and interesting game which is developed in  C programming  language which supports a single player competing against a computer opponent. The game has been slightly modified to suit the development of a single player game and make it simple and interesting at the same time.
 
 ## Installation 
 
@@ -33,7 +33,7 @@ git clone https://github.com/MiaYWei/Group_G_UNO-Card-Game
 OR 
 
 Go to https://github.com/MiaYWei/Group_G_UNO-Card-Game and click on the "Download" option to download the
-the zip folder of the project.
+zip folder of the project.
 
 ## Compiling the project 
 
@@ -45,13 +45,14 @@ the zip folder of the project.
 ![image](https://user-images.githubusercontent.com/42897174/102678709-26564100-4178-11eb-925d-592a30cee251.png)
 
 * After the execution of the previous command, we see that the executable files will be created in the bin folder.
-* The user can run the application by using the command `./bin/UNO-Card-Game.exe`.
+* The user can run the application by using the command `./bin/UNO-Card-Game.exe` or by using the command 'make run'
+  on the Cygwin terminal.
 
 ## Testing
 
 * After executing the 'make all' command, we will see a 'UNO-Card-Game_Test.exe' file created in the bin folder. To run the test files
   please use the command `./bin/UNO-Card-Game_Test.exe`.
-* The output of the test file is logged to 'test_log.txt' in the same folder. This file gives a summary of the outputs
+* The output of the test file is logged to 'test_log.txt' in the same folder. This file gives the summary of the outputs
   (success/failure) for all the test cases in the test files. 
   
   
@@ -62,7 +63,7 @@ After executing the program, the following Welcome screen is displayed with the 
 
 
 ## Rules 
- The rules of the game are available to the user by choosing option '1' in the Main menu. We can also take a look at the keyboard inputs required for the human player to play the game here. They are also available in-depth in the readme file linked below.
+ The rules of the game are available to the user by choosing option '1' in the Main menu. We can also take a look at the keyboard inputs required for the human player to play the game here. They are also available in depth in the readme file linked below.
  
  [UNO Express Readme file](https://github.com/MiaYWei/Group_G_UNO-Card-Game/blob/master/README.md)
 
@@ -74,18 +75,18 @@ After executing the program, the following Welcome screen is displayed with the 
 
 * Also, for the game to begin, one card is placed on the table which is displayed on the screen( highlighted in yellow).
 
-* The player to take a turn next is also displayed on the screen.
+* The player to take turn next is also displayed on the screen.
 
 ## Project Modules
 The project is split into 5 modules as follows,
 
 * Menu Display-  Displays the Welcome screen along with the Main menu during the start of the game.
 
-* Game - This module handles the initialization of the game, assigning each player with 5 cards during the start of the game and setting up the discard and draw piles. This also has the functionality to end each player's turn as well as quit the game.
+* Game - This module handles the initialization of the game, assigning each player with 5 cards during the start of the game and setting up the discard and draw piles. This also has the functionality to end each player's turn as well as quit game.
 
-* Cards Management - All card related functionalities like the declaration of cards structures, global variables, add/remove the card, display card are all taken care of here.
+* Cards Management - All card related functionalities like the declaration of cards structures, global variables, add/remove card, display card are all taken care of here.
 
-* Computer Player - Computer player-related functions are implemented here.
+* Computer Player - Computer player related functions is implemented here.
 
 * Human Player- Human player functionality is supported here.
 
@@ -96,12 +97,12 @@ This game is designed with a predefined set of rules for the human player to fol
 
 ![image](https://user-images.githubusercontent.com/42897174/102587250-8649da80-40d9-11eb-9064-5a4de171b2ee.png)
 
-Scenarios where the Human player will be faced with a warning:
+Scenarios where the Human player will be faced with warnings:
 
-* When an invalid card is chosen. Say, for example, when the card discarded does not match the card on the table with either color/number.
+* When a invalid card is chosen. Say, for example, when the card discarded does not match   the card on table with either color/number.
 * When you discard a card that doesn't belong to your deck of cards.
-* When you try to draw a card twice from the draw pile. Just one drawcard per turn is allowed.
-* When you try to end you turn before you draw card/discard card. If you don't have any cards to match the card on the table, you are expected to draw a card first and then end your turn.
+* When you try to draw card twice from the draw pile. Just one draw card per turn is allowed.
+* When you try to end you turn before you draw card/discard card. If you don't have any   cards to match the card on the table, you are expected to draw card first and then end your turn.
 
 
 </div>
