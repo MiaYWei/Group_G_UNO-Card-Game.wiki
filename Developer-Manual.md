@@ -108,6 +108,7 @@ The following file structure is used to organize files in this repository:
 
 * /bin - Contains the files created after executing the make file.
 * /doc - Contains the designed flowchart for the application.  The main documentation can be found in the [UNO Express User Manual](https://github.com/MiaYWei/Group_G_UNO-Card-Game/wiki/User-Manual).
+         Also contains the doxygen config file to generate the doxygen documentation.
 * /src - Contains the definition for all functions.
 * /include -  All Header files are included here that are used throughout the application.
 * /test
