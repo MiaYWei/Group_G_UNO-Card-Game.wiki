@@ -12,7 +12,7 @@
 
 ## Introduction
 
-UNO Express Card Game is a fun and interesting game which is developed in  C programming  language which supports a single player competing against a computer opponent. The game has been slightly modified to suit the development of a single player game and make it simple and interesting at the same time.
+UNO Express Card Game is a fun and interesting game which is developed in  C programming  language which supports a single player competing against a computer opponent. The game has been slightly modified to suit development of a single player game and make it simple and interesting at the same time.
 
 ## Installation 
 
@@ -32,7 +32,7 @@ git clone https://github.com/MiaYWei/Group_G_UNO-Card-Game
 
 OR 
 
-Go to https://github.com/MiaYWei/Group_G_UNO-Card-Game and click on the "Download" option to download the
+Go to https://github.com/MiaYWei/Group_G_UNO-Card-Game and click on "Download" option to download the
 zip folder of the project.
 
 ## Compiling the project 
@@ -40,13 +40,14 @@ zip folder of the project.
 * Open the folder containing the project downloaded in the previous step and copy its path.
 * Open Cygwin64 Terminal, type cd (path), and enter.
 * Ensure to initialize the project using `make clean` to remove all build artifacts.
-* Type the command `make all` and click on enter. The screenshot below shows the expected output after executing this command.
+* Type the command `make all` and click on enter. Screenshot below shows the expected output after executing this command.
 
 ![image](https://user-images.githubusercontent.com/42897174/102678709-26564100-4178-11eb-925d-592a30cee251.png)
 
 * After the execution of the previous command, we see that the executable files will be created in the bin folder.
-* The user can run the application by using the command `./bin/UNO-Card-Game.exe` or by using the command 'make run'
-  on the Cygwin terminal.
+* The user can run the application by using the command 'make run'.
+* To generate the doxygen documentation run 'make doxygen'. You will see an html folder will be created and you can open the index.html in it  
+  to view the html page created by doxygen.
 
 ## Testing
 
@@ -97,7 +98,7 @@ This game is designed with a predefined set of rules for the human player to fol
 
 ![image](https://user-images.githubusercontent.com/42897174/102587250-8649da80-40d9-11eb-9064-5a4de171b2ee.png)
 
-Scenarios where the Human player will be faced with warnings:
+Scenarios where the Human player will be faced with warning:
 
 * When a invalid card is chosen. Say, for example, when the card discarded does not match   the card on table with either color/number.
 * When you discard a card that doesn't belong to your deck of cards.
