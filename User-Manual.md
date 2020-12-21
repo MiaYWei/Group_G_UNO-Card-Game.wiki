@@ -46,8 +46,8 @@ zip folder of the project.
 
 * After the execution of the previous command, we see that the executable files will be created in the bin folder.
 * The user can run the application by using the command 'make run'.
-* To generate the doxygen documentation run 'make doxygen'. You will see an html folder will be created and you can open the index.html in it  
-  to view the html page created by doxygen.
+* To generate the doxygen documentation run 'make doxygen'. You will see an html folder will be created and you can open
+   the index.html to view the html page created by doxygen.
 
 ## Testing
 
